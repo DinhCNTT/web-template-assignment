@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Age - Free Website Template</title>
+    <link href="/css/tooplate_style.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="/css/nivo-slider.css" type="text/css" media="screen" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+    <script src="/js/jquery.nivo.slider.js"></script>
+    <script>
+        function clearText(field) {
+            if (field.defaultValue == field.value) field.value = '';
+            else if (field.value == '') field.value = field.defaultValue;
+        }
+    </script>
+    <script>
+        $(window).load(function () {
+            $('#slider').nivoSlider({
+                effect: 'random',
+                slices: 10,
+                animSpeed: 500,
+                pauseTime: 2200,
+                startSlide: 0,
+                directionNav: false,
+                directionNavHide: false,
+                controlNav: false,
+                controlNavThumbs: false,
+                pauseOnHover: true,
+                manualAdvance: false,
+                captionOpacity: 0.8
+            });
+        });
+    </script>
+</head>
+
+<body class="homepage">
+
+    <div id="tooplate_wrapper">
+
+        <!-- ========== HEADER (Person A - Push 1) ========== -->
+        <div id="tooplate_header">
+            <div id="site_title">
+                <h1><a href="/">Green Age</a></h1>
+            </div>
+            <div class="cleaner"></div>
+        </div>
+
+        <!-- TODO: Navigation (Person B) -->
+        <!-- TODO: Banner/Slider (Person A) -->
+        <!-- TODO: Welcome Section (Person B + A) -->
+        <!-- TODO: Latest Projects (Person B) -->
+        <div class="cleaner"></div>
+    </div>
+
+    <!-- TODO: Footer (Person A) -->
+
+</body>
+
+</html>
